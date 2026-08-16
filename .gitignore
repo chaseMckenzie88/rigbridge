@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Working animation files and their Blender autosaves
+exports/*.blend
+exports/*.blend1
+
+*.log

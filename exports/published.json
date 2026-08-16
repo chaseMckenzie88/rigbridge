@@ -1,0 +1,110 @@
+{
+  "Dash_Back": {
+    "asset_id": "112083966712528",
+    "published_at": "2026-08-14T22:10:48",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Dash_Back.rbxmx",
+    "superseded": []
+  },
+  "Dash_Back_Left": {
+    "asset_id": "124695128600007",
+    "published_at": "2026-08-14T22:10:51",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Dash_Back_Left.rbxmx",
+    "superseded": []
+  },
+  "Dash_Back_Right": {
+    "asset_id": "138255843507527",
+    "published_at": "2026-08-14T22:10:54",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Dash_Back_Right.rbxmx",
+    "superseded": []
+  },
+  "Dash_Forward_A": {
+    "asset_id": "79730288519426",
+    "published_at": "2026-08-14T22:10:56",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Dash_Forward_A.rbxmx",
+    "superseded": []
+  },
+  "Dash_Forward_B": {
+    "asset_id": "138771918633122",
+    "published_at": "2026-08-14T22:10:58",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Dash_Forward_B.rbxmx",
+    "superseded": []
+  },
+  "Dash_Forward_Left": {
+    "asset_id": "91394992690475",
+    "published_at": "2026-08-14T22:11:01",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Dash_Forward_Left.rbxmx",
+    "superseded": []
+  },
+  "Dash_Forward_Right": {
+    "asset_id": "94326634335000",
+    "published_at": "2026-08-14T22:11:03",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Dash_Forward_Right.rbxmx",
+    "superseded": []
+  },
+  "Dash_Left": {
+    "asset_id": "104749599953980",
+    "published_at": "2026-08-14T22:08:49",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Dash_Left.rbxmx",
+    "superseded": []
+  },
+  "Dash_Right": {
+    "asset_id": "95438727206212",
+    "published_at": "2026-08-14T22:11:06",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Dash_Right.rbxmx",
+    "superseded": []
+  },
+  "Run_Back": {
+    "asset_id": "109608517103110",
+    "published_at": "2026-08-14T22:11:09",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Run_Back.rbxmx",
+    "superseded": []
+  },
+  "Run_Left": {
+    "asset_id": "139112759186909",
+    "published_at": "2026-08-14T22:11:11",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Run_Left.rbxmx",
+    "superseded": []
+  },
+  "Run_Loop_v2": {
+    "asset_id": "126754334894082",
+    "published_at": "2026-08-14T22:11:13",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Run_Loop_v2.rbxmx",
+    "superseded": []
+  },
+  "Run_Right": {
+    "asset_id": "105388116474416",
+    "published_at": "2026-08-14T22:11:15",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Run_Right.rbxmx",
+    "superseded": []
+  },
+  "ShinobiCombatIdle": {
+    "asset_id": "84863418781890",
+    "published_at": "2026-08-14T22:11:17",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/ShinobiCombatIdle.rbxmx",
+    "superseded": []
+  },
+  "Walk_Back": {
+    "asset_id": "127567713348086",
+    "published_at": "2026-08-14T22:11:20",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Walk_Back.rbxmx",
+    "superseded": []
+  },
+  "Walk_Forward": {
+    "asset_id": "92776836117392",
+    "published_at": "2026-08-14T22:11:23",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Walk_Forward.rbxmx",
+    "superseded": []
+  },
+  "Walk_Left": {
+    "asset_id": "127467378882227",
+    "published_at": "2026-08-14T22:11:26",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Walk_Left.rbxmx",
+    "superseded": []
+  },
+  "Walk_Right": {
+    "asset_id": "138710949398109",
+    "published_at": "2026-08-14T22:11:29",
+    "source": "C:/Users/chase/development/rblx-game/assets/animations/Walk_Right.rbxmx",
+    "superseded": []
+  }
+}
